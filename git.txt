@@ -1,3 +1,13 @@
+--------user & Email-----
+
+git config --list[used to list the user name and email]
+
+git config --globel user.name "username"
+git config --globel user.email "email"
+ 
+
+
+
 local-work-space [the work space of the indivitual]
 remote-repository [the parent file of the project]
 
@@ -21,3 +31,4 @@ git commit -m "commit message" [to add staged data to local repository]
    -U --untracked
    -M --modified
    -A --staged
+   
